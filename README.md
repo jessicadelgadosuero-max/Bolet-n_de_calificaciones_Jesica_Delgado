@@ -1,6 +1,6 @@
 # Boletín de Calificaciones Jesica Delgado
 
-# Nombre: Jesica Delgado (2024-3909)
+# Nombre: Jesica Delgado (2024-3909) 
 
 
 # Descripción del programa: 
