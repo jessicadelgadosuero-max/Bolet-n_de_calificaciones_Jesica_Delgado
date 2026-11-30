@@ -40,12 +40,9 @@ Listado de las asignaturas registradas con sus respectivos promedios y situacion
 
 En esta captura se evidencia el ingreso correcto de los datos del estudiante, la selección de la tanda y el registro de al menos tres asignaturas con sus respectivas calificaciones de los cuatro períodos. También se muestra cómo el programa calcula automáticamente el promedio y determina la situación académica de cada materia.
 
+<img width="1252" height="932" alt="image" src="https://github.com/user-attachments/assets/0a209ec8-19a4-420a-aac7-baef023ac9e7" />
 
-
-# Resumen general de calificaciones:
-
-Muestra el resultado final del proceso de registro, incluyendo el promedio general del estudiante con dos decimales, la cantidad de asignaturas aprobadas, en recuperación y reprobadas, así como la situación académica general.
-
+<img width="1257" height="922" alt="image" src="https://github.com/user-attachments/assets/3ee770f0-5eaf-4863-bf9f-2ffaea4efb59" />
 
 
 # Manejo de errores y validacion:
@@ -54,9 +51,14 @@ En esta captura se evidencia el funcionamiento de las validaciones implementadas
 
 El sistema informa al usuario sobre el dato que debe corregir y evita que se registren calificaciones inválidas.
 
+<img width="1252" height="937" alt="image" src="https://github.com/user-attachments/assets/22defcd1-a933-4c08-ad60-571cc0b2354b" />
+
+
 # Limpiar:
 
 Esta captura muestra el funcionamiento del botón Limpiar, que permite restablecer los campos de entrada, las selecciones, la lista de asignaturas y los contadores, dejando el formulario en su estado inicial para realizar un nuevo registro.
+
+<img width="1247" height="935" alt="image" src="https://github.com/user-attachments/assets/fe5f5362-1e26-4eb8-b08a-901296cf6c6e" />
 
 
 # Sistema que se utilizo:
