@@ -1,1 +1,1 @@
-# Bolet-n_de_calificaciones_Jesica_Delgado
+# Boletín de Calificaciones Jesica Delgado
